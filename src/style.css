@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap');
+
+/* สำคัญมาก แก้ปัญหาล้นจอ */
+*{
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Prompt', sans-serif;
+  margin: 0;
+  padding: 40px 15px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  transition: 0.3s;
+}
+
+/* ================= LIGHT MODE ================= */
+
+body.light{
+  background: linear-gradient(135deg,#8bf7ff,#011354);
+  color: #000000;
+}
+
+body.light .container{
+  background: #00abfbd1;
+}
+
+/* ================= DARK MODE ================= */
+
+body.dark{
+  background: #000000;
+  color: #ffffff;
+}
+
+body.dark .container{
+  background: #031497;
+}
+
+/* ================= CONTAINER ================= */
+
+.container{
+  width: 100%;
+  max-width: 800px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(91, 91, 91, 0.651);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* ================= HEADINGS ================= */
+
+h2{
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+h3{
+  margin-top: 30px;
+}
+
+/* ================= INPUT ================= */
+
+input{
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+input:focus{
+  outline: none;
+  border-color: #2a5298;
+  box-shadow: 0 0 8px rgba(42,82,152,0.4);
+}
+
+/* file input ไม่ล้น */
+input[type="file"]{
+  width: 100%;
+}
+
+/* ================= BUTTON ================= */
+
+button{
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* ปุ่มหลัก */
+#addBtn{
+  background: linear-gradient(135deg,#2a5298,#1e3c72);
+  color: white;
+}
+
+#addBtn:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(8, 79, 200, 0.919);
+}
+
+/* ปุ่มลบทั้งหมด */
+#clearAll{
+  background: #e74c3c;
+  color: white;
+}
+
+#clearAll:hover{
+  background: #c0392b;
+}
+
+/* ================= TABLE ================= */
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+thead{
+  background: linear-gradient(135deg,#1e3c72,#2a5298);
+  color: white;
+}
+
+th, td{
+  padding: 12px;
+  text-align: center;
+}
+
+tbody tr{
+  background: #f8f9ff;
+  transition: 0.3s;
+}
+
+tbody tr:nth-child(even){
+  background: #eef2ff;
+}
+
+tbody tr:hover{
+  background: #dce6ff;
+}
+
+/* Dark mode table */
+body.dark tbody tr{
+  background: #0a55c6;
+}
+
+body.dark tbody tr:nth-child(even){
+  background: #1f3dd4;
+}
+
+body.dark tbody tr:hover{
+  background: #0f1d99;
+}
+
+/* ================= CHART ================= */
+
+canvas{
+  width: 100% !important;
+  max-width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+body.dark canvas{
+  background: #a4b7dd;
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeIn{
+  from{
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
