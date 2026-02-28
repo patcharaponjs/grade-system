@@ -190,3 +190,91 @@ body.dark canvas{
     transform: translateY(0);
   }
 }
+/* ================= ADD USER PAGE ================= */
+
+.add-user-box {
+  width: 380px;
+  margin: 100px auto;
+  padding: 40px;
+  border-radius: 25px;
+  background: linear-gradient(135deg,#65f6b7,#85ebfd);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  text-align: center;
+  animation: slideIn 0.4s ease;
+}
+
+/* animation */
+@keyframes slideIn {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.add-user-box h2 {
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+/* input */
+.add-user-box input {
+  width: 95%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+/* button */
+.add-user-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 20px;
+  border: none;
+  font-weight: bold;
+  background: #ffffff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-user-box button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* message */
+#addUserMsg {
+  margin-top: 10px;
+  font-size: 14px;
+  color: white;
+}
+
+/* back button */
+#backLogin {
+  margin-top: 15px;
+  color: white;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+#backLogin:hover {
+  text-decoration: underline;
+  color: #000;
+}
+
+/* Dark mode support */
+body.dark .add-user-box {
+  background: linear-gradient(135deg,#232526,#414345);
+}
+
+body.dark #addUserMsg,
+body.dark #backLogin {
+  color: #fff;
+}
